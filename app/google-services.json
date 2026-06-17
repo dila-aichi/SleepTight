@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "197997683230",
+    "firebase_url": "https://sleeptight-3ed81-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sleeptight-3ed81",
+    "storage_bucket": "sleeptight-3ed81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197997683230:android:37731dbf99c3b21920c40f",
+        "android_client_info": {
+          "package_name": "com.example.sleeptight"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhlG6GYdKYo3ONNjTx1oZxnj5Y77pOMnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

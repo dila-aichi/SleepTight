@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.sleeptight.app-merged_res-5:/xml_backup_rules.xml.flat",
+        "source": "com.example.sleeptight.app-main-7:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.sleeptight.app-merged_res-5:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.sleeptight.app-main-7:/xml/data_extraction_rules.xml"
+    }
+]

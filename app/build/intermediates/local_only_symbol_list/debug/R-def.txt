@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+color blue_primary
+string already_have_account
+string app_name
+string create_account
+string email_address
+string excellent
+string firebase_database_url
+string gcm_defaultSenderId
+string good
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string password
+string poor
+string project_id
+string sign_in
+string sign_up
+string welcome_back
+style Theme.SleepTight
+xml backup_rules
+xml data_extraction_rules

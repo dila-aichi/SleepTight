@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SleepTight</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">***</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">If you already have an account. Sign in</string>
+    <string name="excellent">Excellent</string>
+    <string name="good">Good</string>
+    <string name="poor">Poor</string>
+</resources>

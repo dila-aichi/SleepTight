@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_primary">#1B4985</color>
+    <string name="already_have_account">If you already have an account. Sign in</string>
+    <string name="app_name">SleepTight</string>
+    <string name="create_account">Create Account</string>
+    <string name="email_address">Email Address</string>
+    <string name="excellent">Excellent</string>
+    <string name="firebase_database_url" translatable="false">https://sleeptight-3ed81-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">197997683230</string>
+    <string name="good">Good</string>
+    <string name="google_api_key" translatable="false">AIzaSyDhlG6GYdKYo3ONNjTx1oZxnj5Y77pOMnA</string>
+    <string name="google_app_id" translatable="false">1:197997683230:android:37731dbf99c3b21920c40f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDhlG6GYdKYo3ONNjTx1oZxnj5Y77pOMnA</string>
+    <string name="google_storage_bucket" translatable="false">sleeptight-3ed81.firebasestorage.app</string>
+    <string name="password">***</string>
+    <string name="poor">Poor</string>
+    <string name="project_id" translatable="false">sleeptight-3ed81</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="welcome_back">Welcome back!</string>
+    <style name="Theme.SleepTight" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="android:statusBarColor">@color/blue_primary</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

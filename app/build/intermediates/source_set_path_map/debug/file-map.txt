@@ -1,0 +1,81 @@
+com.example.sleeptight.app-res-0 C:\MAIN PROJECT\SleepTight\app\build\generated\res\processDebugGoogleServices
+com.example.sleeptight.app-resValues-1 C:\MAIN PROJECT\SleepTight\app\build\generated\res\resValues\debug
+com.example.sleeptight.app-packageDebugResources-2 C:\MAIN PROJECT\SleepTight\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.sleeptight.app-packageDebugResources-3 C:\MAIN PROJECT\SleepTight\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.sleeptight.app-merged_res-4 C:\MAIN PROJECT\SleepTight\app\build\intermediates\merged_res\debug
+com.example.sleeptight.app-debug-5 C:\MAIN PROJECT\SleepTight\app\src\debug\res
+com.example.sleeptight.app-main-6 C:\MAIN PROJECT\SleepTight\app\src\main\res
+com.example.sleeptight.app-appcompat-1.6.1-7 C:\Users\user\.gradle\caches\transforms-3\01b4c3b9d78f2419a94ed8da0b12bb4d\transformed\appcompat-1.6.1\res
+com.example.sleeptight.app-lifecycle-livedata-core-2.6.2-8 C:\Users\user\.gradle\caches\transforms-3\077206962741cc62651cd1cc11cd2fa2\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.sleeptight.app-ui-geometry-release-9 C:\Users\user\.gradle\caches\transforms-3\0b4868fdd44d3998374c1a40c229e236\transformed\ui-geometry-release\res
+com.example.sleeptight.app-navigation-common-ktx-2.7.4-10 C:\Users\user\.gradle\caches\transforms-3\18961590f366268ac2a2be35e6de3bef\transformed\navigation-common-ktx-2.7.4\res
+com.example.sleeptight.app-lifecycle-viewmodel-2.6.2-11 C:\Users\user\.gradle\caches\transforms-3\1dbef623d4b869a0f548d74de2f9e4c6\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.sleeptight.app-datastore-1.0.0-12 C:\Users\user\.gradle\caches\transforms-3\20b923139de94e241a7294c7e49e1663\transformed\datastore-1.0.0\res
+com.example.sleeptight.app-runtime-saveable-release-13 C:\Users\user\.gradle\caches\transforms-3\20f8d51d2e147d34dffa2f757f45aa40\transformed\runtime-saveable-release\res
+com.example.sleeptight.app-coordinatorlayout-1.1.0-14 C:\Users\user\.gradle\caches\transforms-3\2348e4e1da5b4d6ea9b08cf7a80e57e9\transformed\coordinatorlayout-1.1.0\res
+com.example.sleeptight.app-profileinstaller-1.3.1-15 C:\Users\user\.gradle\caches\transforms-3\236ebf714dd970cf0a0e348a2fb5964a\transformed\profileinstaller-1.3.1\res
+com.example.sleeptight.app-ui-tooling-data-release-16 C:\Users\user\.gradle\caches\transforms-3\23a0c27bbe3f652d79414504a1e55377\transformed\ui-tooling-data-release\res
+com.example.sleeptight.app-material-release-17 C:\Users\user\.gradle\caches\transforms-3\26b4276e06d46b787a94ef7bf2886763\transformed\material-release\res
+com.example.sleeptight.app-sqlite-framework-2.4.0-18 C:\Users\user\.gradle\caches\transforms-3\29607ef0bdf600b7b7f1396ac445b5e4\transformed\sqlite-framework-2.4.0\res
+com.example.sleeptight.app-material3-1.1.2-19 C:\Users\user\.gradle\caches\transforms-3\29db5ee5568faf63a466f5df851f1586\transformed\material3-1.1.2\res
+com.example.sleeptight.app-animation-core-release-20 C:\Users\user\.gradle\caches\transforms-3\32c9eb7721cfcc0edb93ee2c654271e0\transformed\animation-core-release\res
+com.example.sleeptight.app-material-icons-core-release-21 C:\Users\user\.gradle\caches\transforms-3\36c91f057685996906b1a8a7e02188bf\transformed\material-icons-core-release\res
+com.example.sleeptight.app-ui-tooling-release-22 C:\Users\user\.gradle\caches\transforms-3\3c2e45a3bcad3cf8371e06275d47249a\transformed\ui-tooling-release\res
+com.example.sleeptight.app-animation-release-23 C:\Users\user\.gradle\caches\transforms-3\3c63ff7792271fb206099d14ce4d0a84\transformed\animation-release\res
+com.example.sleeptight.app-activity-compose-1.8.0-24 C:\Users\user\.gradle\caches\transforms-3\420b88f894cdfd02ab6fd51bd8ba0503\transformed\activity-compose-1.8.0\res
+com.example.sleeptight.app-startup-runtime-1.1.1-25 C:\Users\user\.gradle\caches\transforms-3\4547ad57ef52f6ae28d64142264ef7fd\transformed\startup-runtime-1.1.1\res
+com.example.sleeptight.app-material-ripple-release-26 C:\Users\user\.gradle\caches\transforms-3\502a21cb2fa42ba194445698c02a129f\transformed\material-ripple-release\res
+com.example.sleeptight.app-activity-ktx-1.8.0-27 C:\Users\user\.gradle\caches\transforms-3\528d7ae54bff1df7ac593a0ff45a9157\transformed\activity-ktx-1.8.0\res
+com.example.sleeptight.app-ui-graphics-release-28 C:\Users\user\.gradle\caches\transforms-3\56a531ac3bd4d80cdd85b6481d05ceba\transformed\ui-graphics-release\res
+com.example.sleeptight.app-lifecycle-runtime-ktx-2.6.2-29 C:\Users\user\.gradle\caches\transforms-3\585c16bde295c90ff579835602dabf1a\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.example.sleeptight.app-navigation-common-2.7.4-30 C:\Users\user\.gradle\caches\transforms-3\5b9ee1c6ad746456c7d3acfd599e2451\transformed\navigation-common-2.7.4\res
+com.example.sleeptight.app-navigation-runtime-ktx-2.7.4-31 C:\Users\user\.gradle\caches\transforms-3\5e43c995e7c16156a2eaa3574d70ace1\transformed\navigation-runtime-ktx-2.7.4\res
+com.example.sleeptight.app-drawerlayout-1.1.1-32 C:\Users\user\.gradle\caches\transforms-3\600b45111aa8d890b8d8b3587910e287\transformed\drawerlayout-1.1.1\res
+com.example.sleeptight.app-material-icons-extended-release-33 C:\Users\user\.gradle\caches\transforms-3\604d4eeedfa6d7fe2f0a65ecb9273799\transformed\material-icons-extended-release\res
+com.example.sleeptight.app-coil-base-2.4.0-34 C:\Users\user\.gradle\caches\transforms-3\653bb34bad9bb0798e11fa0a41b033ef\transformed\coil-base-2.4.0\res
+com.example.sleeptight.app-navigation-runtime-2.7.4-35 C:\Users\user\.gradle\caches\transforms-3\67e04d84a514fb800c093f679a7a12be\transformed\navigation-runtime-2.7.4\res
+com.example.sleeptight.app-foundation-release-36 C:\Users\user\.gradle\caches\transforms-3\67ee45b9ea737644145b6892b33b2e40\transformed\foundation-release\res
+com.example.sleeptight.app-lifecycle-service-2.6.2-37 C:\Users\user\.gradle\caches\transforms-3\686a38ed622212579fd05192153acfe1\transformed\lifecycle-service-2.6.2\res
+com.example.sleeptight.app-fragment-1.3.6-38 C:\Users\user\.gradle\caches\transforms-3\68d18f025e973b736a9da2e66b30eb25\transformed\fragment-1.3.6\res
+com.example.sleeptight.app-core-1.12.0-39 C:\Users\user\.gradle\caches\transforms-3\6d341a0f7227be277931e834836224ce\transformed\core-1.12.0\res
+com.example.sleeptight.app-room-ktx-2.6.0-40 C:\Users\user\.gradle\caches\transforms-3\6d8c23fe9b5d3dfe1acca41dbd991732\transformed\room-ktx-2.6.0\res
+com.example.sleeptight.app-lifecycle-viewmodel-savedstate-2.6.2-41 C:\Users\user\.gradle\caches\transforms-3\703a2a605b9966df9fcc2913f06f8a2b\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.sleeptight.app-savedstate-1.2.1-42 C:\Users\user\.gradle\caches\transforms-3\745a4882d43ca8ca68081e8e26d7a606\transformed\savedstate-1.2.1\res
+com.example.sleeptight.app-lifecycle-runtime-2.6.2-43 C:\Users\user\.gradle\caches\transforms-3\7ab8a5510c8243b39e5028e596862357\transformed\lifecycle-runtime-2.6.2\res
+com.example.sleeptight.app-lifecycle-viewmodel-compose-2.6.2-44 C:\Users\user\.gradle\caches\transforms-3\7d9c1d964d8d7f6097197342d8b3198a\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.example.sleeptight.app-savedstate-ktx-1.2.1-45 C:\Users\user\.gradle\caches\transforms-3\80328d55e91cab29ea0dd504a77762b4\transformed\savedstate-ktx-1.2.1\res
+com.example.sleeptight.app-ui-unit-release-46 C:\Users\user\.gradle\caches\transforms-3\80fa9d115fbc8686efc8f25aee76435c\transformed\ui-unit-release\res
+com.example.sleeptight.app-navigation-compose-2.7.4-47 C:\Users\user\.gradle\caches\transforms-3\87a628f4f3b0e8f018f793e1656869c8\transformed\navigation-compose-2.7.4\res
+com.example.sleeptight.app-work-runtime-ktx-2.8.1-48 C:\Users\user\.gradle\caches\transforms-3\89535b332efe9a03e56a41ce22fb0c08\transformed\work-runtime-ktx-2.8.1\res
+com.example.sleeptight.app-runtime-release-49 C:\Users\user\.gradle\caches\transforms-3\8a9b869bb15a0d563849d374ba4a997f\transformed\runtime-release\res
+com.example.sleeptight.app-core-runtime-2.2.0-50 C:\Users\user\.gradle\caches\transforms-3\8f6e869637615d35ebdd90df754d0879\transformed\core-runtime-2.2.0\res
+com.example.sleeptight.app-emoji2-1.4.0-51 C:\Users\user\.gradle\caches\transforms-3\907a62d72be0d44f8a4aa61b19aefc27\transformed\emoji2-1.4.0\res
+com.example.sleeptight.app-recyclerview-1.1.0-52 C:\Users\user\.gradle\caches\transforms-3\988f73f5901dbf46314f4a9631a5b317\transformed\recyclerview-1.1.0\res
+com.example.sleeptight.app-activity-1.8.0-53 C:\Users\user\.gradle\caches\transforms-3\a31da5547a01fc16dd8fe3b6ea288ed5\transformed\activity-1.8.0\res
+com.example.sleeptight.app-sqlite-2.4.0-54 C:\Users\user\.gradle\caches\transforms-3\a4d4a51e97cacf8864c50fa37c37e3f5\transformed\sqlite-2.4.0\res
+com.example.sleeptight.app-transition-1.2.0-55 C:\Users\user\.gradle\caches\transforms-3\a90089cd2c32f84b9323f2b9fd9889de\transformed\transition-1.2.0\res
+com.example.sleeptight.app-play-services-basement-18.1.0-56 C:\Users\user\.gradle\caches\transforms-3\abd948e95de8b376af669e55540ee103\transformed\play-services-basement-18.1.0\res
+com.example.sleeptight.app-viewpager2-1.0.0-57 C:\Users\user\.gradle\caches\transforms-3\abeb2a3e738996291af3db11936f818c\transformed\viewpager2-1.0.0\res
+com.example.sleeptight.app-constraintlayout-2.0.1-58 C:\Users\user\.gradle\caches\transforms-3\af51a516507a8bc1e48e9f8138f49a35\transformed\constraintlayout-2.0.1\res
+com.example.sleeptight.app-ui-test-manifest-1.5.4-59 C:\Users\user\.gradle\caches\transforms-3\b32f9dd8047cb2d92618d092d6d21fff\transformed\ui-test-manifest-1.5.4\res
+com.example.sleeptight.app-browser-1.4.0-60 C:\Users\user\.gradle\caches\transforms-3\b73d657b61266ff0b8534406931b9e36\transformed\browser-1.4.0\res
+com.example.sleeptight.app-customview-poolingcontainer-1.0.0-61 C:\Users\user\.gradle\caches\transforms-3\b97f68141ef525d76cc75c1e7409936d\transformed\customview-poolingcontainer-1.0.0\res
+com.example.sleeptight.app-lifecycle-process-2.6.2-62 C:\Users\user\.gradle\caches\transforms-3\bff958c08ba19be0370d86ce57af85c7\transformed\lifecycle-process-2.6.2\res
+com.example.sleeptight.app-cardview-1.0.0-63 C:\Users\user\.gradle\caches\transforms-3\c01206db7e993c1ad05df502137d6cec\transformed\cardview-1.0.0\res
+com.example.sleeptight.app-firebase-common-20.4.2-64 C:\Users\user\.gradle\caches\transforms-3\c12d48ec1596b7836572d69c3a2bb846\transformed\firebase-common-20.4.2\res
+com.example.sleeptight.app-foundation-layout-release-65 C:\Users\user\.gradle\caches\transforms-3\c5624f5ce2a036dfde6004f35dc5f5f8\transformed\foundation-layout-release\res
+com.example.sleeptight.app-lifecycle-livedata-2.6.2-66 C:\Users\user\.gradle\caches\transforms-3\c5d3e619518750c5e77d069f2b58a89e\transformed\lifecycle-livedata-2.6.2\res
+com.example.sleeptight.app-room-runtime-2.6.0-67 C:\Users\user\.gradle\caches\transforms-3\c791c9a86581467f8b86cc38c9ec02fd\transformed\room-runtime-2.6.0\res
+com.example.sleeptight.app-material-1.10.0-68 C:\Users\user\.gradle\caches\transforms-3\cb91676ce1e644070f0dc9df41ca004c\transformed\material-1.10.0\res
+com.example.sleeptight.app-ui-release-69 C:\Users\user\.gradle\caches\transforms-3\d9d09939ea6da7b2dcd86223133ec963\transformed\ui-release\res
+com.example.sleeptight.app-annotation-experimental-1.3.0-70 C:\Users\user\.gradle\caches\transforms-3\df8506bf5713ac5ed3b14e52eb848162\transformed\annotation-experimental-1.3.0\res
+com.example.sleeptight.app-work-runtime-2.8.1-71 C:\Users\user\.gradle\caches\transforms-3\f1a5fb683b2e901028c3bd1256fbf34e\transformed\work-runtime-2.8.1\res
+com.example.sleeptight.app-play-services-base-18.1.0-72 C:\Users\user\.gradle\caches\transforms-3\f3d98ab05d01aca3d9f831f4f255fdc8\transformed\play-services-base-18.1.0\res
+com.example.sleeptight.app-appcompat-resources-1.6.1-73 C:\Users\user\.gradle\caches\transforms-3\f4603baccf41974e6f36ee527c76a657\transformed\appcompat-resources-1.6.1\res
+com.example.sleeptight.app-core-ktx-1.12.0-74 C:\Users\user\.gradle\caches\transforms-3\f4778beb44d8ad4f463685e601016dc6\transformed\core-ktx-1.12.0\res
+com.example.sleeptight.app-ui-tooling-preview-release-75 C:\Users\user\.gradle\caches\transforms-3\f498f814d34b51ec8bb626819cdfee8d\transformed\ui-tooling-preview-release\res
+com.example.sleeptight.app-lifecycle-viewmodel-ktx-2.6.2-76 C:\Users\user\.gradle\caches\transforms-3\f69ca86dbcce5164b91f89eefcf1757b\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.example.sleeptight.app-ui-text-release-77 C:\Users\user\.gradle\caches\transforms-3\f74821f79b38a56afadbf036d4226fdc\transformed\ui-text-release\res
+com.example.sleeptight.app-emoji2-views-helper-1.4.0-78 C:\Users\user\.gradle\caches\transforms-3\f81763397d789f72005770d7f1e0e72c\transformed\emoji2-views-helper-1.4.0\res
+com.example.sleeptight.app-datastore-preferences-1.0.0-79 C:\Users\user\.gradle\caches\transforms-3\f86af84017a4cee0e53dfdad542386aa\transformed\datastore-preferences-1.0.0\res
+com.example.sleeptight.app-ui-util-release-80 C:\Users\user\.gradle\caches\transforms-3\fdf7757e09588fd5a81316d36712337d\transformed\ui-util-release\res

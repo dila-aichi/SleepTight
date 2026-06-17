@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://sleeptight-3ed81-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">197997683230</string>
+    <string name="google_api_key" translatable="false">AIzaSyDhlG6GYdKYo3ONNjTx1oZxnj5Y77pOMnA</string>
+    <string name="google_app_id" translatable="false">1:197997683230:android:37731dbf99c3b21920c40f</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDhlG6GYdKYo3ONNjTx1oZxnj5Y77pOMnA</string>
+    <string name="google_storage_bucket" translatable="false">sleeptight-3ed81.firebasestorage.app</string>
+    <string name="project_id" translatable="false">sleeptight-3ed81</string>
+</resources>
